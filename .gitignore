@@ -1,0 +1,9 @@
+.DS_Store
+._*
+*.exe
+*.zip
+.env
+*.p12
+*.pfx
+*.key
+*pairing*.plist
